@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeX Video Wallpaper</string>
+    <string name="wallpaper_label">DeX Video Wallpaper</string>
+    <string name="wallpaper_description">Memutar video berulang tanpa suara khusus di layar eksternal Samsung DeX (displayId != 0) dan pratinjau.</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_diagnostics">Diagnostik</string>
+
+    <!-- Header -->
+    <string name="app_subtitle">Samsung DeX · Tanpa Root</string>
+    <string name="status_uid_format">UID %1$d</string>
+    <string name="status_shell_connected">Shell Aktif</string>
+    <string name="status_disconnected">Terputus</string>
+
+    <!-- Video section -->
+    <string name="section_video_title">Sumber Video DeX</string>
+    <string name="empty_video_title">Belum ada video dipilih</string>
+    <string name="empty_video_hint">Pilih file MP4/MKV/WEBM untuk disalin ke penyimpanan internal aplikasi dan diputar berulang tanpa suara di Samsung DeX.</string>
+    <string name="action_pick_video">Pilih Video</string>
+    <string name="action_change_video">Ganti Video</string>
+    <string name="action_clear_video">Hapus video</string>
+    <string name="action_toggle_preview">Putar atau jeda pratinjau video</string>
+    <string name="badge_muted_loop">Bisu · Loop</string>
+    <string name="badge_internal_copy">Tersimpan Internal</string>
+    <string name="video_copying">Menyalin video ke penyimpanan internal…</string>
+    <string name="preview_unavailable">Pratinjau tidak dapat dimuat</string>
+
+    <!-- Shizuku section -->
+    <string name="section_shizuku_title">Koneksi Shizuku &amp; UserService</string>
+    <string name="shizuku_checking">Memeriksa layanan Shizuku…</string>
+    <string name="shizuku_not_installed">Shizuku belum terpasang</string>
+    <string name="shizuku_not_installed_hint">Pasang aplikasi Shizuku dari Play Store atau GitHub, lalu aktifkan via Wireless Debugging (tanpa root).</string>
+    <string name="shizuku_not_running">Shizuku belum berjalan</string>
+    <string name="shizuku_not_running_hint">Buka aplikasi Shizuku dan mulai layanan via Wireless Debugging atau ADB agar UserService UID shell (2000) dapat berjalan.</string>
+    <string name="shizuku_permission_required">Izin Shizuku diperlukan</string>
+    <string name="shizuku_permission_hint">Izinkan DeX Video Wallpaper mengakses Shizuku untuk menjalankan UserService dengan UID shell (2000).</string>
+    <string name="shizuku_ready">Izin diberikan — siap menghubungkan</string>
+    <string name="shizuku_binding">Menghubungkan UserService…</string>
+    <string name="shizuku_connected_shell">UserService aktif sebagai shell (UID %1$d)</string>
+    <string name="shizuku_connected_other">UserService aktif (UID %1$d)</string>
+    <string name="action_request_shizuku">Minta Izin Shizuku</string>
+    <string name="action_bind_service">Jalankan UserService</string>
+    <string name="action_unbind_service">Putus Service</string>
+    <string name="action_retry_check">Cek Ulang</string>
+
+    <!-- Apply & Verify section -->
+    <string name="section_apply_title">Terapkan ke Samsung DeX</string>
+    <string name="action_apply_dex">Terapkan Wallpaper DeX</string>
+    <string name="action_applying_dex">Menerapkan ke DeX…</string>
+    <string name="action_verify_status">Verifikasi Status</string>
+    <string name="action_open_preview">Pratinjau Live Wallpaper</string>
+    <string name="apply_safety_note">Hanya menargetkan FLAG_DISPLAY_DEX | FLAG_SYSTEM via callingPackage com.android.shell. Wallpaper layar HP tetap terlindungi.</string>
+    <string name="apply_blocker_no_video">Pilih video terlebih dahulu sebelum menerapkan ke DeX.</string>
+    <string name="apply_blocker_no_service">Hubungkan Shizuku UserService (UID 2000) terlebih dahulu.</string>
+
+    <!-- Verification card -->
+    <string name="section_verify_title">Verifikasi semGetWallpaperComponent</string>
+    <string name="label_dex_display">Layar DeX (DEX | SYSTEM)</string>
+    <string name="label_phone_display">Layar HP (SYSTEM)</string>
+    <string name="label_phone_lock">Layar Kunci (LOCK)</string>
+    <string name="status_phone_protected">Aman · Tidak berubah</string>
+    <string name="status_phone_changed">Peringatan · Berubah!</string>
+    <string name="status_dex_matched">Cocok dengan service ini</string>
+    <string name="status_dex_not_matched">Belum mengarah ke service ini</string>
+    <string name="status_not_checked">Belum diverifikasi</string>
+    <string name="label_signature_used">Signature Dipakai</string>
+    <string name="label_flag_used">Flag Dipakai</string>
+
+    <!-- Diagnostics screen -->
+    <string name="diag_env_title">Lingkungan Perangkat</string>
+    <string name="diag_displays_title">Display Terdeteksi (DisplayManager)</string>
+    <string name="diag_logs_title">Log Aktivitas</string>
+    <string name="diag_copy_logs">Salin log</string>
+    <string name="diag_clear_logs">Bersihkan log</string>
+    <string name="diag_empty_logs">Belum ada aktivitas tercatat.</string>
+    <string name="diag_architecture_title">Perilaku WallpaperService</string>
+    <string name="diag_architecture_body">• supportsMultipleDisplays=\"true\" aktif pada metadata wallpaper.\n• MediaPlayer memutar berulang tanpa suara hanya saat isPreview atau displayId != 0.\n• Layar HP utama (displayId == 0) tidak memutar video.\n• Otomatis jeda saat permukaan tidak terlihat (onVisibilityChanged = false).</string>
+</resources>

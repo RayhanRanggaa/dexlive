@@ -1,0 +1,6 @@
+{
+  "name": "DeX Video Wallpaper",
+  "description": "Atur wallpaper video berulang tanpa suara khusus layar Samsung DeX tanpa root menggunakan Shizuku tanpa mengubah wallpaper layar HP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
